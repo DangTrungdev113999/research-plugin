@@ -1,0 +1,17 @@
+{
+  "name": "research-plugin",
+  "owner": {
+    "name": "trungdt",
+    "url": "https://github.com/DangTrungdev113999"
+  },
+  "plugins": [
+    {
+      "name": "research",
+      "source": ".",
+      "description": "Pipeline nghiên cứu chủ đề chuyên sâu: gom nguồn -> dossier ra disk -> ingest Arkon (verbatim cho luật gốc) + NotebookLM. Pipeline đầu tiên: /research:so-huu-tri-tue (SHTT VN/Mỹ/Nhật/Trung).",
+      "version": "0.1.0",
+      "category": "research",
+      "tags": ["research", "arkon", "notebooklm", "tavily", "knowledge-base", "legal", "vietnamese"]
+    }
+  ]
+}

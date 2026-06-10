@@ -1,0 +1,10 @@
+{
+  "name": "research",
+  "description": "Pipeline nghiên cứu chủ đề chuyên sâu cho Claude Code. Gom nguồn (Tavily + WebSearch, ưu tiên nguồn chính thống) -> ghi dossier có trích dẫn ra disk (source-of-truth) -> CHECKPOINT duyệt -> auto-ingest Arkon KB (verbatim cho văn bản luật gốc) + NotebookLM (best-effort). Roadmap sống, mỗi run đào sâu một nhánh, dedup nguồn đã có. Pipeline đầu tiên: /research:so-huu-tri-tue (SHTT VN/Mỹ/Nhật/Trung).",
+  "version": "0.1.0",
+  "author": { "name": "trungdt", "url": "https://github.com/DangTrungdev113999" },
+  "homepage": "https://github.com/DangTrungdev113999/research-plugin",
+  "repository": "https://github.com/DangTrungdev113999/research-plugin",
+  "license": "MIT",
+  "keywords": ["research", "arkon", "notebooklm", "tavily", "knowledge-base", "legal", "vietnamese"]
+}
