@@ -1,5 +1,6 @@
 {
   "name": "research-plugin",
+  "description": "Marketplace cho plugin research — pipeline nghiên cứu chủ đề chuyên sâu (gom nguồn -> dossier -> Arkon + NotebookLM).",
   "owner": {
     "name": "trungdt",
     "url": "https://github.com/DangTrungdev113999"
